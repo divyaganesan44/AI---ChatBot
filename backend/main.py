@@ -15,7 +15,7 @@ load_dotenv()
 MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
 app = FastAPI(title="RAG Chatbot API")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:4200"],
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:4200","https://ai-chat-bot-zeta-opal.vercel.app"],
                    allow_methods=["*"], allow_headers=["*"])
 
 # Chroma embeds text locally (all-MiniLM-L6-v2); the model downloads on first use.
