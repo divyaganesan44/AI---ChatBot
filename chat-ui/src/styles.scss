@@ -1,0 +1,28 @@
+/* You can add global styles to this file, and also import other style files */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7fb; color: #172033; }
+app-root { display: grid; grid-template-columns: 280px 1fr; height: 100vh; }
+aside { background: #1d2b53; color: #fff; padding: 20px; overflow-y: auto; }
+h1 { font-size: 1.3rem; }
+.upload { display: block; background: #ffe566; color: #172033; padding: 10px; border-radius: 6px; text-align: center; cursor: pointer; }
+.upload input { position: absolute; opacity: 0; width: 1px; }
+.upload:focus-within { outline: 3px solid #fff; }
+.doc { display: flex; justify-content: space-between; gap: 8px; margin-top: 14px; overflow-wrap: anywhere; }
+.doc small { display: block; opacity: .7; }
+.doc button { background: none; border: 0; color: inherit; cursor: pointer; }
+main { display: flex; flex-direction: column; padding: 20px; min-height: 0; }
+section { flex: 1; overflow-y: auto; }
+article { max-width: 70ch; margin-bottom: 14px; padding: 12px 16px; border-radius: 10px; background: #fff; white-space: pre-wrap; overflow-wrap: anywhere; }
+article.user { margin-left: auto; background: #dbe4ff; }
+details { margin-top: 10px; font-size: .85rem; white-space: normal; }
+mark { display: block; background: #fff4a8; padding: 6px; }
+.error { color: #b00020; }
+.composer { display: flex; gap: 8px; }
+.composer input { flex: 1; min-width: 0; padding: 12px; font: inherit; }
+.composer button { padding: 0 20px; background: #1d2b53; color: #fff; border: 0; border-radius: 6px; }
+.composer button:disabled { opacity: .5; }
+@media (max-width: 640px) { app-root { grid-template-columns: 1fr; grid-template-rows: auto 1fr; } aside { max-height: 35vh; } }
+.reply { white-space: normal; line-height: 1.5; overflow-x: auto; }
+.reply table { border-collapse: collapse; margin: 10px 0; }
+.reply th, .reply td { border: 1px solid #d5dbea; padding: 8px; text-align: left; vertical-align: top; }
+.reply th { background: #eef1fa; }
