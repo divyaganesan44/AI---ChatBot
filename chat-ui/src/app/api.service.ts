@@ -8,7 +8,7 @@ export interface Message { role: 'user' | 'assistant'; content: string; sources?
 @Injectable({ providedIn: 'root' })
 export class ApiService {
   private http = inject(HttpClient);
-  private base = 'http://127.0.0.1:8000/api';
+  private base = 'https://ai-chatbot-8a1g.onrender.com/api';
 
   list() { return this.http.get<Doc[]>(`${this.base}/documents`); }
   remove(name: string) { return this.http.delete(`${this.base}/documents/${encodeURIComponent(name)}`); }
